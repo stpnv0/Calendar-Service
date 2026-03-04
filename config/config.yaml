@@ -1,0 +1,32 @@
+http:
+  host: 0.0.0.0
+  port: 8080
+  timeout:
+    read: 5s
+    write: 5s
+    idle: 30s
+
+logger:
+  level: info
+  format: json
+  buffer_size: 1024
+
+database:
+  host: localhost
+  port: 5432
+  user: calendar
+  password: calendar_secret
+  name: calendar_db
+  sslmode: disable
+  max_open_conns: 10
+  max_idle_conns: 5
+
+archiver:
+  interval: 5m
+  retain_age: 720h # 30 дней
+
+reminder:
+  interval: 10s
+
+telegram:
+  bot_token: ""
